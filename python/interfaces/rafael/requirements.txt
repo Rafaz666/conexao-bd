@@ -1,0 +1,6 @@
+pandas==2.3.3
+SQLAlchemy==2.0.45
+psycopg2-binary==2.9.11
+panel==1.8.4
+python-dotenv==1.2.1
+nbconvert
